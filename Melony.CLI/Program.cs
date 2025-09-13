@@ -50,17 +50,17 @@ internal class Program(Options opts)
         await File.WriteAllTextAsync(Path.Combine(outputFolder.FullName, "VERSION"), version);
 
 
-        //if (!opts.DebugLocalData)
-        //{
-        //    //Install Melon
-        //    await InstallMelon();
-        //    CleanPlugins();
-        //    // Run Melon at least once to get dlls
-        //    await RunGame("Support Module Loaded");
-        //    CheckMelonInstalled();
-        //    //Extract types
-            //await BuildClassExtractor();
-        //}
+        if (!opts.DebugLocalData)
+        {
+            //Install Melon
+            await InstallMelon();
+            CleanPlugins();
+            // Run Melon at least once to get dlls
+            await RunGame("Support Module Loaded");
+            CheckMelonInstalled();
+            //Extract types
+            await BuildClassExtractor();
+        }
 
         CheckMelonInstalled();
 
@@ -68,7 +68,7 @@ internal class Program(Options opts)
         // Extract assets asynchronously
         if (opts.AssetRippeFolderPath != null)
         {
-            //tasks = tasks.Append(ExtractAssets());
+            tasks = tasks.Append(ExtractAssets());
         }
         // Extract data
         tasks = tasks.Append(BuildDataExtractor());
@@ -142,35 +142,23 @@ internal class Program(Options opts)
         bundleName = bundleName.Replace("_.bundle", "").Replace(".bundle", "");
         var output = Path.Combine(outputFolder.FullName, "assets", bundleFolder, bundleName);
         Directory.CreateDirectory(output);
-        //var input  = dofusFolder.FullName + "/Dofus_Data/StreamingAssets/Content/Picto/Spells/spellstate_.bundle";
-        //var output = dofusFolder.FullName + "/Dofus_Data/StreamingAssets/Content/Picto/Spells/spellstate/";
-        //var assetStudioPath = "./AssetStudio.CLI.exe";
 
         Debug.WriteLine($"Extracting: {bundleFolder}/{bundleName} to: {output}");
-        //var cmd = $"{assetStudioPath} \"{input}\" \"{output}\" --silent --types Sprite --game Normal --unity_version 2022.3.42f1 --logger_flags Error";
 
         // AssetRipper
         var cmd =
             $"{AssetRipperExePath} " +
-            $"-i \"{input}\" " + // "-i AssetRipper\\Source\\AssetRipper.CLI\\temp\\input\\alignment_assets_1x.bundle " +
-            $"-o \"{output}\" " + // "-o AssetRipper\\Source\\AssetRipper.CLI\\temp\\output " +
+            $"-i \"{input}\" " + 
+            $"-o \"{output}\" " +
             "-t Texture2D " +
             $"-v {opts.UnityVersion}";
 
         await Run(cmd);
-        //var sprites = new DirectoryInfo(Path.Combine(output, "Sprite"));
         var spritesout = new DirectoryInfo(output);
         var spritesFiles = spritesout.GetFiles("*.png", SearchOption.AllDirectories);
-        foreach (var file in spritesFiles) //sprites.GetFiles())
+        foreach (var file in spritesFiles)
         {
             file.MoveTo(Path.Combine(output, file.Name), true);
-        }
-        try
-        {
-            //sprites.Delete();
-        }
-        catch (Exception)
-        {
         }
     }
 
@@ -178,12 +166,8 @@ internal class Program(Options opts)
     #region Util
     async Task RunGame(string untilLog)
     {
-        // \"dofus-beta-2.73.45.43/Dofus.exe\"
         var dofusExePath = Path.Combine(dofusFolder.FullName, "Dofus.exe");
-        //var scriptPath = Path.Combine(melonyFolder.FullName, "scripts/bepinex-run-until");
-        //var cmd = $"node \"{scriptPath}\" \"{dofusPath}\" \"{untilLog}\"";
         var cmd = $"{dofusExePath}";
-        //await Run(cmd);
         await RunUntilLog(untilLog, cmd);
     }
 
@@ -215,21 +199,6 @@ internal class Program(Options opts)
 
         return false;
     }
-
-    private async Task<bool> CheckLog(string log)
-    {
-        var logPath = Path.Combine(dofusFolder.FullName, "MelonLoader", "Latest.log");
-        if (!File.Exists(logPath))
-            return false;
-        var lines = await File.ReadAllLinesAsync(logPath);
-        foreach (var line in lines)
-        {
-            if (line.Contains(log))
-                return true;
-        }
-        return false;
-    }
-
     static async Task<string> GetLatestVersion(string game, string platform, string branch)
     {
         HttpClient client = new();
