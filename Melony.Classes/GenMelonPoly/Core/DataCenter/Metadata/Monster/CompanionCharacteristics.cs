@@ -1,0 +1,12 @@
+using UnityEngine;
+
+namespace GenMelonPoly.Core.DataCenter.Metadata.Monster;
+
+public class CompanionCharacteristics {
+	public System.Int32 id { get; init; }
+	public System.Int32 caracId { get; init; }
+	public System.Int32 companionId { get; init; }
+	public System.Int32 order { get; init; }
+	public List<object> statPerLevelRange { get; init; }
+	public System.String m_name { get; init; }
+}

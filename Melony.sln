@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Melony.CLI", "Melony.CLI\Melony.CLI.csproj", "{959DD51C-0E3E-45A7-A57E-71CB6FD5CC63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Melony.DataExtractor", "Melony.DataExtractor\Melony.DataExtractor.csproj", "{B5D1B315-C3B8-C755-EDB8-E2F2B5707031}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Melony.ClassExtractor", "Melony.ClassExtractor\Melony.ClassExtractor.csproj", "{DB7C3C7C-6716-B687-3801-39D35DC5F96C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Melony.Classes", "Melony.Classes\Melony.Classes.csproj", "{1B372C2E-4EAC-492C-BF30-694DC4B09DA7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{959DD51C-0E3E-45A7-A57E-71CB6FD5CC63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{959DD51C-0E3E-45A7-A57E-71CB6FD5CC63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{959DD51C-0E3E-45A7-A57E-71CB6FD5CC63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{959DD51C-0E3E-45A7-A57E-71CB6FD5CC63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5D1B315-C3B8-C755-EDB8-E2F2B5707031}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5D1B315-C3B8-C755-EDB8-E2F2B5707031}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5D1B315-C3B8-C755-EDB8-E2F2B5707031}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5D1B315-C3B8-C755-EDB8-E2F2B5707031}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB7C3C7C-6716-B687-3801-39D35DC5F96C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB7C3C7C-6716-B687-3801-39D35DC5F96C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB7C3C7C-6716-B687-3801-39D35DC5F96C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB7C3C7C-6716-B687-3801-39D35DC5F96C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B372C2E-4EAC-492C-BF30-694DC4B09DA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B372C2E-4EAC-492C-BF30-694DC4B09DA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B372C2E-4EAC-492C-BF30-694DC4B09DA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B372C2E-4EAC-492C-BF30-694DC4B09DA7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {23D208F8-A06D-40AD-9069-CAF7AABE4611}
+	EndGlobalSection
+EndGlobal

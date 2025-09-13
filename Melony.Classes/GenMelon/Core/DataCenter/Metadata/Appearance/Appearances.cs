@@ -1,0 +1,9 @@
+using UnityEngine;
+
+namespace GenMelon.Core.DataCenter.Metadata.Appearance;
+
+public class Appearances {
+	public System.Int32 id { get; init; }
+	public System.Int32 type { get; init; }
+	public System.String data { get; init; }
+}

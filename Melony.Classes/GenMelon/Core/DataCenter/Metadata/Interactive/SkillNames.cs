@@ -1,0 +1,9 @@
+using UnityEngine;
+
+namespace GenMelon.Core.DataCenter.Metadata.Interactive;
+
+public class SkillNames {
+	public System.Int32 id { get; init; }
+	public System.Int32 nameId { get; init; }
+	public System.String m_name { get; init; }
+}

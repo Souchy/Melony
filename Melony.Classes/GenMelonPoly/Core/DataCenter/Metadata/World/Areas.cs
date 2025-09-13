@@ -1,0 +1,19 @@
+using UnityEngine;
+
+namespace GenMelonPoly.Core.DataCenter.Metadata.World;
+
+public class Areas {
+	public System.Int32 id { get; init; }
+	public System.Int32 nameId { get; init; }
+	public System.Int32 superAreaId { get; init; }
+	public System.Boolean containHouses { get; init; }
+	public System.Boolean containPaddocks { get; init; }
+	public object bounds { get; init; }
+	public System.Int32 worldmapId { get; init; }
+	public System.Boolean hasWorldMap { get; init; }
+	public System.Boolean hasSuggestion { get; init; }
+	public System.String m_unDiacriticalName { get; init; }
+	public System.String m_name { get; init; }
+	public object m_worldMap { get; init; }
+	public object m_superArea { get; init; }
+}
