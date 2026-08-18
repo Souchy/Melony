@@ -122,5 +122,7 @@ public enum StatId {
 	ReceivedDamageMultiplierSpells = 141,
 	ReceivedDamageMultiplierWeapon = 142,
 	DealtHealMultiplier = 143,
+	AllDamageMultiplier = 150,
+	PushDamagePercent = 158,
 	Unknown = -1,
 }

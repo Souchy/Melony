@@ -10,6 +10,7 @@ public class AreaData {
 	public System.Boolean containPaddocks { get; init; }
 	public object bounds { get; init; }
 	public System.Int32 worldmapId { get; init; }
+	public List<System.Int32> subareaIds { get; init; }
 	public System.Boolean hasWorldMap { get; init; }
 	public System.Boolean hasSuggestion { get; init; }
 	public System.String m_unDiacriticalName { get; init; }

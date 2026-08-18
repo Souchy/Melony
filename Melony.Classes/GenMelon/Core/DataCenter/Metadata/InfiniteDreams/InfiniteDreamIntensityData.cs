@@ -11,5 +11,6 @@ public class InfiniteDreamIntensityData {
 	public System.Int32 money { get; init; }
 	public System.Int32 additionalLife { get; init; }
 	public System.Int32 nameId { get; init; }
+	public System.Int32 dreamFragments { get; init; }
 	public System.String m_name { get; init; }
 }

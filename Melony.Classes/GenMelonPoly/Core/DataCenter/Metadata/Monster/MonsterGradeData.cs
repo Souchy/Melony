@@ -21,7 +21,6 @@ public class MonsterGradeData {
 	public System.Int16 neutralResistance { get; init; }
 	public System.Int32 gradeXp { get; init; }
 	public System.Byte damageReflect { get; init; }
-	public System.Byte hiddenLevel { get; init; }
 	public System.UInt16 strength { get; init; }
 	public System.UInt16 intelligence { get; init; }
 	public System.UInt16 chance { get; init; }

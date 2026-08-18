@@ -16,5 +16,6 @@ public class MonsterDropData {
 	public System.Boolean hasCriterions { get; init; }
 	public System.Boolean hiddenIfInvalidCriterions { get; init; }
 	public List<object> specificDropCoefficient { get; init; }
+	public System.Boolean disableDropModificator { get; init; }
 	public object m_monster { get; init; }
 }

@@ -13,6 +13,7 @@ public class MonsterData {
 	public List<GenMelon.Core.DataCenter.Metadata.Monster.AnimFunMonsterData> animFunList { get; init; }
 	public List<GenMelon.Core.DataCenter.Metadata.Monster.MonsterDropData> drops { get; init; }
 	public List<GenMelon.Core.DataCenter.Metadata.Monster.MonsterDropData> temporisDrops { get; init; }
+	public List<GenMelon.Core.DataCenter.Metadata.Monster.MonsterGlobalDropData> globalDrops { get; init; }
 	public List<System.UInt32> subareas { get; init; }
 	public List<System.Int32> spells { get; init; }
 	public List<System.String> spellGrades { get; init; }
@@ -29,6 +30,8 @@ public class MonsterData {
 	public System.Int16 aggressiveAttackDelay { get; init; }
 	public System.Byte scaleGradeRef { get; init; }
 	public List<GenMelon.Core.DataCenter.Types.WrappedFloatList> characRatios { get; init; }
+	public System.Boolean isBounty { get; init; }
+	public List<GenMelon.Core.DataCenter.Metadata.Monster.MonsterSoulData> souls { get; init; }
 	public System.String m_name { get; init; }
 	public System.String m_unDiacriticalName { get; init; }
 	public GenMelon.Core.DataCenter.Metadata.Monster.MonsterRaceData m_type { get; init; }

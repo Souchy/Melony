@@ -11,4 +11,6 @@ public class HeadData {
 	public System.String label { get; init; }
 	public System.Int32 order { get; init; }
 	public System.Boolean payable { get; init; }
+	public System.Boolean availableAtCreation { get; init; }
+	public System.Int32 nameId { get; init; }
 }

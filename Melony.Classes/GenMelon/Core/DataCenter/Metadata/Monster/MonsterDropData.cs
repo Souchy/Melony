@@ -16,5 +16,6 @@ public class MonsterDropData {
 	public System.Boolean hasCriterions { get; init; }
 	public System.Boolean hiddenIfInvalidCriterions { get; init; }
 	public List<GenMelon.Core.DataCenter.Metadata.Monster.MonsterDropCoefficientData> specificDropCoefficient { get; init; }
+	public System.Boolean disableDropModificator { get; init; }
 	public GenMelon.Core.DataCenter.Metadata.Monster.MonsterData m_monster { get; init; }
 }

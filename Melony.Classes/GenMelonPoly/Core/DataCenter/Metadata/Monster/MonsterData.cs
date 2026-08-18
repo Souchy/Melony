@@ -13,6 +13,7 @@ public class MonsterData {
 	public List<object> animFunList { get; init; }
 	public List<object> drops { get; init; }
 	public List<object> temporisDrops { get; init; }
+	public List<object> globalDrops { get; init; }
 	public List<System.UInt32> subareas { get; init; }
 	public List<System.Int32> spells { get; init; }
 	public List<System.String> spellGrades { get; init; }
@@ -29,6 +30,8 @@ public class MonsterData {
 	public System.Int16 aggressiveAttackDelay { get; init; }
 	public System.Byte scaleGradeRef { get; init; }
 	public List<object> characRatios { get; init; }
+	public System.Boolean isBounty { get; init; }
+	public List<object> souls { get; init; }
 	public System.String m_name { get; init; }
 	public System.String m_unDiacriticalName { get; init; }
 	public object m_type { get; init; }

@@ -16,4 +16,5 @@ public enum SpellLevelFlags {
 	NeedVisibleEntity = 1024,
 	NeedCellWithoutPortal = 2048,
 	PortalProjectionForbidden = 4096,
+	ProportionalDiagonal = 8192,
 }

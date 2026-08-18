@@ -18,6 +18,7 @@ public class EffectData {
 	public System.String theoreticalDescriptionId { get; init; }
 	public System.Int32 theoreticalPattern { get; init; }
 	public System.Boolean showInSet { get; init; }
+	public System.Boolean parametersFixed { get; init; }
 	public System.SByte bonusType { get; init; }
 	public System.Boolean useInFight { get; init; }
 	public System.Int32 effectPriority { get; init; }

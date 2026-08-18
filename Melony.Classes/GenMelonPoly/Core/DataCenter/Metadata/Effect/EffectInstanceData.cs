@@ -18,7 +18,7 @@ public class EffectInstanceData {
 	public System.Byte delay { get; init; }
 	public System.String triggers { get; init; }
 	public System.SByte effectElement { get; init; }
-	public System.Int16 spellId { get; init; }
+	public System.Int32 spellId { get; init; }
 	public System.Int32 effectTriggerDuration { get; init; }
 	public object zoneDescr { get; init; }
 	public object m_memoizedValues { get; init; }

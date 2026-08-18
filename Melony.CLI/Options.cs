@@ -28,6 +28,9 @@ internal class Options
     [Option("install_melon", Required = false)]
     public bool InstallMelon { get; set; }
 
+    [Option("melon_version", Required = false)]
+    public string MelonVersion { get; set; } = "0.7.3";
+
     [Option('a', "assetripper", Required = false, HelpText = "Path to AssetRipper executable")]
     public string? AssetRippeFolderPath { get; set; }
 

@@ -4,7 +4,7 @@ namespace GenMelonPoly.Core.DataCenter.Metadata.Item;
 
 public class ItemData {
 	public GenMelonPoly.Core.DataCenter.Metadata.Item.ItemFlags m_flags { get; init; }
-	public System.UInt16 id { get; init; }
+	public System.Int32 id { get; init; }
 	public System.UInt32 nameId { get; init; }
 	public System.UInt16 typeId { get; init; }
 	public System.UInt32 descriptionId { get; init; }
@@ -35,4 +35,5 @@ public class ItemData {
 	public List<object> resourcesBySubarea { get; init; }
 	public System.String importantNoticeId { get; init; }
 	public object m_memoizedValues { get; init; }
+	public object m_data { get; init; }
 }

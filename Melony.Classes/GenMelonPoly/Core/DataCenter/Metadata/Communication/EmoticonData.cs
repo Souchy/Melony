@@ -18,5 +18,6 @@ public class EmoticonData {
 	public System.UInt32 spellLevelId { get; init; }
 	public System.Int32 scale { get; init; }
 	public System.Boolean allowOnMount { get; init; }
+	public System.String criterion { get; init; }
 	public object m_memoizedValues { get; init; }
 }

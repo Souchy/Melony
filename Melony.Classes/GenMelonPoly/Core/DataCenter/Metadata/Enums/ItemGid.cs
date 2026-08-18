@@ -21,6 +21,6 @@ public enum ItemGid {
 	KokokoRecycler = 17207,
 	BreachFragments = 20292,
 	BebemothReflect = 20968,
-	PacifyCristal = 27631,
-	InhibCristal = 27632,
+	InhibCristal = 27631,
+	PacifyCristal = 27632,
 }

@@ -19,6 +19,7 @@ public enum SpellZoneShape {
 	Square = 71,
 	OutsideCircle = 73,
 	Line = 76,
+	Regular = 78,
 	Ring = 79,
 	Point = 80,
 	CrossWithoutCenter = 81,

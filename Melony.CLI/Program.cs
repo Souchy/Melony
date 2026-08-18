@@ -9,6 +9,8 @@ namespace Melony.CLI;
 
 internal class Program(Options opts)
 {
+    private string assetRipperBaseDlUrl = "https://github.com/Souchy/AssetRipper/releases/download/2386364/";
+    private string melonBaseDlUrl = "https://github.com/LavaGang/MelonLoader/releases/download/v#.#.#/MelonLoader.x64.zip";
 
     private DirectoryInfo outputFolder;
     private DirectoryInfo dofusFolder;
@@ -32,6 +34,7 @@ internal class Program(Options opts)
         opts.OutputPath = Environment.GetEnvironmentVariable("OUTPUT_DIR") ?? opts.OutputPath;
         opts.AssetRippeFolderPath = Environment.GetEnvironmentVariable("ASSET_RIPPER_DIR") ?? opts.AssetRippeFolderPath;
         opts.InstallMelon = Environment.GetEnvironmentVariable("INSTALL_MELON")?.Equals("true", StringComparison.InvariantCultureIgnoreCase) ?? opts.InstallMelon;
+        opts.MelonVersion = Environment.GetEnvironmentVariable("MELON_VERSION") ?? opts.MelonVersion;
         opts.UnityVersion = Environment.GetEnvironmentVariable("UNITY_VERSION") ?? opts.UnityVersion;
 
         Environment.SetEnvironmentVariable("DOFUS_DIR", opts.DofusFolderPath, EnvironmentVariableTarget.Process);
@@ -44,6 +47,7 @@ internal class Program(Options opts)
         outputFolder = new DirectoryInfo(opts.OutputPath);
         string configLocalPath = "UserData/MelonPreferences.cfg";
         configPath = Path.Combine(dofusFolder.FullName, configLocalPath);
+        melonBaseDlUrl = melonBaseDlUrl.Replace("#.#.#", opts.MelonVersion);
 
         // Save version
         var version = await GetLatestVersion("dofus", "windows", opts.Branch);
@@ -98,7 +102,7 @@ internal class Program(Options opts)
         if (!opts.InstallMelon)
             return;
 
-        await Download("https://github.com/LavaGang/MelonLoader/releases/download/v0.7.0/MelonLoader.x64.zip", "./melon.zip");
+        await Download(melonBaseDlUrl, "./melon.zip");
         ZipFile.ExtractToDirectory("./melon.zip", dofusFolder.FullName, true);
     }
 
@@ -126,7 +130,7 @@ internal class Program(Options opts)
 
         if (!File.Exists(AssetRipperExePath))
         {
-            string dlUrl = "https://github.com/Souchy/AssetRipper/releases/download/2386364/" + fileName;
+            string dlUrl = assetRipperBaseDlUrl + fileName;
             await Download(dlUrl, AssetRipperExePath);
         }
 
@@ -187,7 +191,8 @@ internal class Program(Options opts)
         using var reader = new StreamReader(stream);
 
         string? line;
-        for (int count = 0; count < maxAttempts; count++)
+        int count = 0; // outside the loop for debugging
+        for (; count < maxAttempts; count++)
         {
             while ((line = await reader.ReadLineAsync()) != null)
             {

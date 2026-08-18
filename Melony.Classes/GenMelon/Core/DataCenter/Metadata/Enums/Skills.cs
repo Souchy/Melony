@@ -11,8 +11,6 @@ public enum Skills {
 	MageShoes = 164,
 	MageTailor = 166,
 	MageJewel = 168,
-	AccessPaddock = 175,
-	BuyPaddock = 176,
 	SellPaddock = 177,
 	ModifyPaddockPrice = 178,
 	ShatterItem = 181,

@@ -23,4 +23,5 @@ public enum JobId {
 	Costumagus = 64,
 	Handyman = 65,
 	Craftmagus = 74,
+	Breeder = 79,
 }

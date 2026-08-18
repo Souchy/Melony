@@ -13,6 +13,7 @@ public class ActivitySuggestionData {
 	public System.Double startDate { get; init; }
 	public System.Double endDate { get; init; }
 	public System.String icon { get; init; }
+	public System.Int32 iconCategoryId { get; init; }
 	public System.String m_name { get; init; }
 	public System.String m_description { get; init; }
 }

@@ -10,4 +10,7 @@ public class SpellZoneDescr {
 	public System.SByte damageDecreaseStepPercent { get; init; }
 	public System.SByte maxDamageDecreaseApplyCount { get; init; }
 	public System.Boolean isStopAtTarget { get; init; }
+	public System.Boolean forcedDirection { get; init; }
+	public System.Boolean includeCarried { get; init; }
+	public System.Boolean onlyAffectIfInSightLine { get; init; }
 }

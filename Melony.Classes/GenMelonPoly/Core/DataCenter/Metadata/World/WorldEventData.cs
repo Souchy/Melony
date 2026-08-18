@@ -19,7 +19,6 @@ public class WorldEventData {
 	public System.Int32 startMsgId { get; init; }
 	public System.Int32 endMsgId { get; init; }
 	public System.Int32 preMsgDelay { get; init; }
-	public System.Int32 scoreMsgTiming { get; init; }
 	public System.Int32 worldEventRewardId { get; init; }
 	public System.Int32 duration { get; init; }
 	public System.Int32 worldEventDataType { get; init; }
